@@ -177,7 +177,7 @@ DELETE
 <|POST
 |
 |
-|X
+|
 |X
 |X
 
@@ -185,7 +185,7 @@ DELETE
 |POST
 |
 |
-|X
+|
 |X
 |X
 
@@ -193,7 +193,7 @@ DELETE
 |POST
 |
 |
-|X
+|
 |X
 |X
 
@@ -230,7 +230,7 @@ DELETE
 |
 |
 |
-|
+|X
 |X
 
 |Delete
